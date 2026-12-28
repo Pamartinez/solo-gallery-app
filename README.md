@@ -1,6 +1,8 @@
-# Video-Image-Libraries
+# Solo Gallery (Android apps)
 
-Android gallery apps built with Kotlin and Jetpack Compose. Each library app shows one kind of media only:
+The source of my Android gallery apps, **Solo Photos** and **Solo Videos**, built with Kotlin and Jetpack Compose. Each app shows one kind of media only. The website is in the [solo-gallery](https://github.com/Pamartinez/solo-gallery) repo.
+
+The Gradle project is named `Video-Image-Libraries`, and its modules are:
 
 | App | Shows | Package | Play Store name (planned) |
 |---|---|---|---|
@@ -26,8 +28,9 @@ Solo Photos and Solo Videos keep everything on the device. They have no accounts
 
 ```
 common/                    Shared data layer, UI components, screens, USB, backup, Dropbox client
-image-library/             Image gallery app
-video-library/             Video gallery app
+image-library/             Image gallery app (Solo Photos)
+video-library/             Video gallery app (Solo Videos)
+gallery-transfer-library/  Uploads device media to Dropbox (not published)
 gallery-transfer-library/  Dropbox bulk and auto upload app
 docs/                      Design notes and feature docs, by area
 scripts/                   verify-consistency.ps1
@@ -55,7 +58,7 @@ Anything both galleries need goes in `common`. The image and video apps must beh
 # Install on a connected device
 ./gradlew :image-library:installDebug :video-library:installDebug
 
-# Unit tests
+# Unit tests (none written yet)
 ./gradlew test
 ```
 
@@ -73,5 +76,5 @@ The full contributor rules are in [`.github/copilot-instructions.md`](.github/co
 
 ## Links
 
-- Website, privacy policy and support: https://pamartinez.github.io/solo-gallery/ (coming soon)
+- Website, privacy policy and support: https://pamartinez.github.io/solo-gallery/
 - Contact: Pablo Martinez, sologallery.apps@outlook.com
